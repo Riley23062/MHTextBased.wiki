@@ -1,2 +1,4 @@
 # **Monster Hunter Text Based**
-It's a project centered around making a monster hunter game playable entirely in command prompt
+A project centered around creating an html based turn based text based rpg
+
+.....based
